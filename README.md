@@ -1,4 +1,5 @@
 # Asteroids
+
 A Python video game based on the classic 1979 arcade game [Asteroids](https://en.wikipedia.org/wiki/Asteroids_(video_game)), built using *[pygame](https://github.com/pygame/pygame)*.
 
 <p align="center">
@@ -8,7 +9,7 @@ A Python video game based on the classic 1979 arcade game [Asteroids](https://en
 ## Requirements
 
 - Python 3.10+
-- [Pygame](https://www.pygame.org/)
+- [Pygame](https://www.pygame.org/docs)
 
 ## Installation
 
@@ -19,7 +20,7 @@ git clone https://github.com/pistashios1/asteroids.git
 cd asteroids
 ```
 
-2. Install Pygame:
+1. Install Pygame:
 
 ```bash
 pip install pygame
@@ -32,13 +33,14 @@ python main.py
 ```
 
 ## Controls
+
 | Key | Action |
 | --- | --- |
-| `W`   /   `Up (↑)`    | Move forward  |
-| `S`   /   `Down (↓)`  | Move backward |
-| `A`   /   `Left (←)`  | Rotate left   |
-| `D`   /   `Right (→)` | Rotate right  |
-| `Space`               | Shoot         |
+| `W`   /   `Up (↑)` | Move forward |
+| `S`   /   `Down (↓)` | Move backward |
+| `A`   /   `Left (←)` | Rotate left |
+| `D`   /   `Right (→)` | Rotate right |
+| `Space` | Shoot |
 
 ## Project Structure
 
@@ -62,19 +64,19 @@ python main.py
 
 ## Future development
 
-  * Add a scoring system
-  * Implement multiple lives and respawning
-  * Add an explosion effect for the asteroids
-  * Add acceleration to the player movement
-  * Make the objects wrap around the screen instead of disappearing
-  * Add a background image
-  * Create different weapon types
-  * Make the asteroids lumpy instead of perfectly round
-  * Make the ship have a triangular hitbox instead of a circular one
-  * Add a shield power-up
-  * Add a speed power-up
-  * Add bombs that can be dropped
-
+- Add a scoring system
+- Implement multiple lives and respawning
+- Add an explosion effect for the asteroids
+- Add acceleration to the player movement
+- Make the objects wrap around the screen instead of disappearing
+- Add a background image
+- Create different weapon types
+- Make the asteroids lumpy instead of perfectly round
+- Make the ship have a triangular hitbox instead of a circular one
+- Add a shield power-up
+- Add a speed power-up
+- Add bombs that can be dropped
 
 ## Acknowledgements
+
 This project was built in WSL2 as part of the [Build Asteroids using Python and Pygame](https://www.boot.dev/courses/build-asteroids-python) course on [Boot.dev](https://www.boot.dev).
