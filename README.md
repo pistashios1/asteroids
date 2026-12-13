@@ -34,11 +34,11 @@ python main.py
 ## Controls
 | Key | Action |
 | --- | --- |
-| W / Up | Move forward |
-| S / Down | Move backward |
-| A / Left | Rotate left |
-| D / Right | Rotate right |
-| Space | Shoot |
+| `W`   /   `Up (↑)`    | Move forward  |
+| `S`   /   `Down (↓)`  | Move backward |
+| `A`   /   `Left (←)`  | Rotate left   |
+| `D`   /   `Right (→)` | Rotate right  |
+| `Space`               | Shoot         |
 
 ## Project Structure
 
