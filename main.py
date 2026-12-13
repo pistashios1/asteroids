@@ -54,10 +54,11 @@ def main():
                 if shot.collides_with(asteroid):
                     log_event("asteroid_shot")
                     shot.kill()
-                    asteroid.kill()
+                    asteroid.split()
+                    break
 
             # Check if the player collides with current asteroid
-            if player.collides_with(asteroid):
+            if asteroid.alive() and player.collides_with(asteroid):
                 log_event("player_hit")
                 print("Game over!")
                 sys.exit()
