@@ -61,6 +61,8 @@ class Player(CircleShape):
         else:
             self.shoot_timer = PLAYER_SHOOT_COOLDOWN_SECONDS
 
-        bullet = Shot(self.position.x, self.position.y)
+        # Set initial position of each shot to the tip of the Player object
+        tip = pygame.Vector2(self.position + pygame.Vector2(0, 1).rotate(self.rotation) * self.radius)
+        bullet = Shot(tip.x, tip.y)
 
         bullet.velocity = pygame.Vector2(0, 1).rotate(self.rotation) * PLAYER_MOVE_SPEED

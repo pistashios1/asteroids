@@ -46,7 +46,17 @@ def main():
         for sprite in drawable:
             sprite.draw(screen)
 
+        # Loop over every asteroid on the field
         for asteroid in asteroids:
+            # Loop over every shot visible
+            for shot in shots:
+                # Check if any bullet collides with current asteroid
+                if shot.collides_with(asteroid):
+                    log_event("asteroid_shot")
+                    shot.kill()
+                    asteroid.kill()
+
+            # Check if the player collides with current asteroid
             if player.collides_with(asteroid):
                 log_event("player_hit")
                 print("Game over!")
