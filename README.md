@@ -15,22 +15,22 @@ A Python video game based on the classic 1979 arcade game [Asteroids](https://en
 
 1. Clone the repository:
 
-```bash
-git clone https://github.com/pistashios1/asteroids.git
-cd asteroids
-```
+    ```bash
+    git clone https://github.com/pistashios1/asteroids.git
+    cd asteroids
+    ```
 
-1. Install Pygame:
+2. Install Pygame:
 
-```bash
-pip install pygame
-```
+    ```bash
+    pip install pygame
+    ```
 
 ## Running the Game
 
-```bash
-python main.py
-```
+  ```bash
+  python main.py
+  ```
 
 ## Controls
 
