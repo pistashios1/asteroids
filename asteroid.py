@@ -26,15 +26,17 @@ class Asteroid(CircleShape):
 
         log_event("asteroid_split")
 
-        # Create 2 new asteroids at the edge of the old asteroid, with angles diverging from the old one.
+        # Set up variables for 2 new asteroids at the edge of the old asteroid, with angles diverging from the old one.
         new_rotation_angle = random.uniform(20, 50)
         asteroid1_angle = self.velocity.rotate(new_rotation_angle)
         asteroid2_angle = self.velocity.rotate(new_rotation_angle * -1)
         new_asteroid_radius = self.radius - ASTEROID_MIN_RADIUS
 
-        offset_1 = asteroid1_angle.normalize() * new_asteroid_radius
-        offset_2 = asteroid2_angle.normalize() * new_asteroid_radius
+        # Offset the new asteroids' center from the old center
+        offset_1 = asteroid1_angle.normalize() * new_asteroid_radius * 1.2
+        offset_2 = asteroid2_angle.normalize() * new_asteroid_radius * 1.2
 
+        # Create 2 new, faster Asteroid objects
         asteroid1 = Asteroid(self.position.x + offset_1.x, self.position.y + offset_1.y, new_asteroid_radius)
         asteroid2 = Asteroid(self.position.x + offset_2.x, self.position.y + offset_2.y, new_asteroid_radius)
         asteroid1.velocity = asteroid1_angle * 1.2
